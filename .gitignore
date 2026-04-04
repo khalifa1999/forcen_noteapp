@@ -1,3 +1,7 @@
+# Environment (secrets)
+.env
+assets/env
+
 # Miscellaneous
 *.class
 *.log
